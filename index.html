@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カジパス料金見積もりツール</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>カジパス料金見積もりツール</h1>
+            <p class="subtitle">家事代行サービスの料金見積もりを簡単にご確認いただけます</p>
+        </header>
+
+        <main>
+            <form id="estimateForm">
+                <section class="form-section">
+                    <h2>コース選択</h2>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="course" value="trial" required>
+                            <span class="radio-custom"></span>
+                            <div class="radio-content">
+                                <strong>お試しコース</strong>
+                                <small>（1時間あたり2,000円、税別・交通費・手数料込み、最低2時間）</small>
+                            </div>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="course" value="regular" required>
+                            <span class="radio-custom"></span>
+                            <div class="radio-content">
+                                <strong>定期コース</strong>
+                                <small>（1時間あたり2,000円、税別・交通費・手数料込み、12ヶ月定期・月1回ご利用、最低2時間）</small>
+                            </div>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="course" value="spot" required>
+                            <span class="radio-custom"></span>
+                            <div class="radio-content">
+                                <strong>スポットコース</strong>
+                                <small>（1時間あたり2,500円、税別・手数料・交通費込み、最低2時間）</small>
+                            </div>
+                        </label>
+                    </div>
+                </section>
+
+
+                <section class="form-section">
+                    <h2>利用時間</h2>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="hours" value="2" required>
+                            <span class="radio-custom"></span>
+                            <span>2時間</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="hours" value="3" required>
+                            <span class="radio-custom"></span>
+                            <span>3時間</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="hours" value="4" required>
+                            <span class="radio-custom"></span>
+                            <span>4時間</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="hours" value="5" required>
+                            <span class="radio-custom"></span>
+                            <span>5時間</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="hours" value="6" required>
+                            <span class="radio-custom"></span>
+                            <span>6時間</span>
+                        </label>
+                    </div>
+                </section>
+
+                <section class="form-section">
+                    <h2>ご希望日・時間（3つ）</h2>
+                    <div class="date-inputs">
+                        <div class="date-time-group">
+                            <div class="input-group">
+                                <label for="date1">第1希望日</label>
+                                <input type="date" id="date1" name="date1" class="form-input" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="time1">第1希望時間</label>
+                                <select id="time1" name="time1" class="form-input" required>
+                                    <option value="">時間を選択してください</option>
+                                    <option value="9:00">9:00</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="12:00">12:00</option>
+                                    <option value="13:00">13:00</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="17:00">17:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="date-time-group">
+                            <div class="input-group">
+                                <label for="date2">第2希望日</label>
+                                <input type="date" id="date2" name="date2" class="form-input" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="time2">第2希望時間</label>
+                                <select id="time2" name="time2" class="form-input" required>
+                                    <option value="">時間を選択してください</option>
+                                    <option value="9:00">9:00</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="12:00">12:00</option>
+                                    <option value="13:00">13:00</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="17:00">17:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="date-time-group">
+                            <div class="input-group">
+                                <label for="date3">第3希望日</label>
+                                <input type="date" id="date3" name="date3" class="form-input" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="time3">第3希望時間</label>
+                                <select id="time3" name="time3" class="form-input" required>
+                                    <option value="">時間を選択してください</option>
+                                    <option value="9:00">9:00</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="12:00">12:00</option>
+                                    <option value="13:00">13:00</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="17:00">17:00</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="form-section">
+                    <h2>ご希望内容</h2>
+                    <textarea id="request" name="request" class="form-input" rows="4" placeholder="例：キッチンとバスルームの清掃、お部屋の片付けなど" required></textarea>
+                </section>
+
+                <section class="form-section">
+                    <h2>気になるところを教えてください</h2>
+                    <div class="input-group">
+                        <label for="photos">写真を選択してください（複数選択可）</label>
+                        <input type="file" id="photos" name="photos" class="form-input file-input" accept="image/*" multiple>
+                        <small class="file-hint">※ JPEG、PNG形式の画像ファイルをアップロードできます（最大5MB/枚）</small>
+                    </div>
+                    <div id="photoPreview" class="photo-preview"></div>
+                </section>
+
+                <section class="form-section">
+                    <h2>お客様情報</h2>
+                    <div class="input-group">
+                        <label for="name">お名前 <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="phone">電話番号 <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="090-1234-5678" required>
+                    </div>
+                </section>
+
+                <section class="estimate-section">
+                    <h2>お見積り金額</h2>
+                    <div class="estimate-box">
+                        <div class="estimate-row total">
+                            <span>合計（税別・交通費・手数料込み）</span>
+                            <span id="totalPrice">¥0</span>
+                        </div>
+                        <div class="estimate-note">
+                            <p>※ 上記金額は税別表示です</p>
+                            <p>※ 手数料・交通費込みの料金です</p>
+                        </div>
+                    </div>
+                </section>
+
+                <button type="submit" class="submit-btn">お見積りを送信</button>
+            </form>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
